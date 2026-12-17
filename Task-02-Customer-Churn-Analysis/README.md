@@ -1,36 +1,56 @@
-# TASK 02 Customer Churn Analysis
 
-## Project Overview
-This project focuses on analyzing customer churn behavior to understand why customers leave a service and identify factors that influence customer retention.
+# Customer Churn Analysis
 
-## Objectives
-- Analyze customer churn patterns.
-- Understand the impact of customer tenure on churn.
-- Examine the relationship between support tickets and customer churn.
-- Identify customers who are more likely to leave.
+## 1. Project Overview
+This project explores customer churn patterns using a fictional practice dataset.
 
-## Technologies Used
+The main objective is to understand how customer tenure and support ticket frequency are associated with churn.
+
+## 2. Dataset
+Input file: practice-data.csv
+
+The dataset contains 160 records and 6 columns:
+- customer_id
+- tenure_months
+- monthly_charge
+- tickets
+- contract
+- churn
+
+Churn values:
+- 0 = Not Churned
+- 1 = Churned
+
+## 3. Tools and Technologies
 - Python
+- Google Colab
 - Pandas
 - NumPy
 - Matplotlib
 - Seaborn
-- Jupyter Notebook
 
-## Key Insights
-- Analyzed churn trends across different customer tenure groups.
-- Explored how customer support interactions relate to churn.
-- Identified potential factors contributing to customer attrition.
+## 4. Analysis Performed
+- Dataset inspection and data quality checks
+- Overall churn analysis
+- Churn rate by customer tenure
+- Churn rate by support tickets
+- Additional analysis by contract type
+- Data visualizations
 
-## Project Workflow
-1. Data Loading
-2. Data Cleaning and Preprocessing
-3. Exploratory Data Analysis (EDA)
-4. Data Visualization
-5. Insights and Conclusions
+## 5. Validation
+Three validation checks were performed:
+1. Dataset record count
+2. Churn rate range
+3. Valid churn values (0 and 1)
 
-## Conclusion
-This analysis helps understand customer churn behavior and highlights important factors that can support better customer retention strategies.
+## 6. Assumptions and Limitations
+- The dataset contains fictional practice data.
+- Customer IDs are repeated; therefore, each row is treated as a separate record.
+- Results describe associations, not causal relationships.
+- Findings should not be generalized to real-world customers.
 
-## Project Status
-Completed
+## 7. Project Structure
+- practice-data.csv: Input dataset
+- README.md: Project documentation
+- plots/: Saved visualizations
+- .ipynb: Analysis notebook
