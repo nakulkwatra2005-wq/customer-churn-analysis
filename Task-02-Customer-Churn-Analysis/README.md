@@ -50,7 +50,8 @@ Three validation checks were performed:
 - Findings should not be generalized to real-world customers.
 
 ## 7. Project Structure
-- practice-data.csv: Input dataset
-- README.md: Project documentation
-- plots/: Saved visualizations
-- .ipynb: Analysis notebook
+- README.md
+- TASK_2_customer_churn_analysis.ipynb 
+-practice-data.csv
+-tenure_churn.png
+-ticket_churn.png
