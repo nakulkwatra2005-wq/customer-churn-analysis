@@ -1,0 +1,4 @@
+Test Case,Expected Result,Observed Result,Status
+Train-Test Separation,No overlapping records,True,PASS
+Majority Baseline,All predictions = 0,[0],PASS
+Metric Range,All metrics between 0 and 1,True,PASS
